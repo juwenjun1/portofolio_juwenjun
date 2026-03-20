@@ -1,0 +1,67 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, darkred, red);
+    color: white;
+    text-align: center;
+}
+
+header {
+    padding: 30px;
+}
+
+nav {
+    background: rgba(0,0,0,0.3);
+    padding: 15px;
+}
+
+nav button {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 16px;
+    margin: 0 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+nav button:hover {
+    text-decoration: underline;
+}
+
+.foto-tengah {
+    margin: 30px 0;
+}
+
+.foto-tengah img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 5px solid white;
+    object-fit: cover;
+}
+
+.content {
+    display: none;
+    background: rgba(255,255,255,0.15);
+    width: 80%;
+    margin: auto;
+    padding: 25px;
+    border-radius: 15px;
+    animation: fade 0.5s;
+}
+
+.content.active {
+    display: block;
+}
+
+.gallery img {
+    width: 220px;
+    margin: 10px;
+    border-radius: 12px;
+}
+
+@keyframes fade {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
